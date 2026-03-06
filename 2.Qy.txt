@@ -1,0 +1,5 @@
+variables in python:
+                    in python variable is a storage location used to store the values there is no limit to a variable.
+
+                    EX:ABC=input("enter")
+                       print("ABC")
